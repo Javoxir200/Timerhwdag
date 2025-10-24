@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Christmas countdown</string>
+    <string name="minutes">Minutes</string>
+    <string name="hour">Hours</string>
+    <string name="seconds">Seconds</string>
+    <string name="days">Days</string>
+    <string name="merryChristmas">It\'s Christmas already</string>
+    <string name="enjoyIt">Enjoy it</string>
+    <string name="still">Still</string>
+    <string name="nightMode">Activate night mode</string>
+    <string name="christmasNotify">Notify me</string>
+    <string name="aboutThis">About this</string>
+    <string name="accept">Accept</string>
+    <string name="reminder">Reminder</string>
+    <string name="cancel">Cancel</string>
+    <string name="writeYourReminderHere">Write your reminder here</string>
+    <string name="successfulSave">Saved successfully</string>
+    <string name="christmas_notify">Christmas notify</string>
+    <string name="aboutThisMsg">Christmas countdown App \n        |developed by  Barry Zea H. \n     |in collaboration with\n     |Martha (Thx).</string>
+    <string name="countdownMsg">Ya es navidad! Felices fiestas</string>
+</resources>
